@@ -94,11 +94,11 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="mailto:info@tycoonguard.com"
+                  href="mailto:info@tycoon-guard.com"
                   className="flex items-center gap-2 text-primary-foreground/80 hover:text-secondary transition-colors"
                 >
                   <Mail className="h-4 w-4" />
-                  <span>info@tycoonguard.com</span>
+                  <span>info@tycoon-guard.com</span>
                 </a>
               </li>
             </ul>

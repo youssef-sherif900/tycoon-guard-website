@@ -92,7 +92,7 @@ export default function RootLayout({
     name: "تايكون جارد للأمن والحراسة وإدارة المشاريع",
     url: "https://tycoon-guard.com/",
     telephone: "+201000006169",
-    email: "info@tycoonguard.com",
+    email: "info@tycoon-guard.com",
     address: {
       "@type": "PostalAddress",
       addressCountry: "EG",
